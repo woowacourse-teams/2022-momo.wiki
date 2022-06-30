@@ -1,4 +1,4 @@
-# 모두의 모임, MOMO
+# 모두 모여라, MOMO
 
 Welcome to the 2022-momo wiki!
 
