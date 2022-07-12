@@ -24,11 +24,11 @@ Content-Type: application/json
 		},
 		{
 			"id": 3
-			"name": "술 모임"
+			"name": "식사"
 		},
 		{
 			"id": 4
-			"name": "헬스 모임"
+			"name": "카페"
 		},
 		...
 	]
