@@ -17,6 +17,7 @@
 <summary> <h3> 🎲 API 명세 </h3> </summary>
 <ul>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EB%AA%85%EC%84%B8-(%EB%AA%A8%EC%9E%84)">모임</a></li>
-<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EB%AA%85%EC%84%B8-(%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)">카테고리</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EB%AA%85%EC%84%B8-(%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)">카테고리</a>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EB%AA%85%EC%84%B8-(%ED%9A%8C%EC%9B%90)">회원</a></li>
 </ul>
 </details>
