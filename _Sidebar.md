@@ -13,7 +13,6 @@
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-07-11-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-07-11</a></li>
 </ul>
 </details>
-
 <details>
 <summary> <h3> 🎲 API 명세 </h3> </summary>
 <ul>
