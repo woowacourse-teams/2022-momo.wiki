@@ -33,3 +33,12 @@
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94-%EA%B7%9C%EC%B9%99">팀 문화</a></li>
 </ul>
 </details>
+
+<details>
+<summary> <h3> 💻 프로젝트 </h3> </summary>
+<ul>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A2%85%EB%A5%98">카테고리 종류</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/BE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4">BE 프로젝트 정보</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/BE-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84">BE 테이블 설계</a></li>
+</ul>
+</details>
