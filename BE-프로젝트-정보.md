@@ -1,0 +1,7 @@
+- Project Name: Momo
+- Java version: 11
+- Spring version: 2.7.1
+- Dependency
+    - spring-boot-starter-web
+    - spring-boot-starter-test
+    - lombok
