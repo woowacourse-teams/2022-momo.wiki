@@ -21,13 +21,15 @@
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-07-20-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-07-20</a></li>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-07-21-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-07-21</a></li>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-07-22-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-07-22</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-07-25-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-07-25</a></li>
 </ul>
 </details>
 
 <details>
-<summary> <h3> 🎲 API 명세 </h3> </summary>
+<summary> <h3> 🎲 API </h3> </summary>
 <ul>
 <li><a href="http://54.180.160.62:8080/docs/index.html">API 명세</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">시나리오</a></li>
 </ul>
 </details>
 
