@@ -31,7 +31,7 @@
 <details>
 <summary> <h3> 🎲 API </h3> </summary>
 <ul>
-<li><a href="http://54.180.160.62:8080/docs/index.html">API 명세</a></li>
+<li><a href="https://api.moyeora.site/docs/index.html">API 명세</a></li>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/API-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">시나리오</a></li>
 </ul>
 </details>
