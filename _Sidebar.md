@@ -40,6 +40,7 @@
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-08-17-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-08-17</a></li>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-08-18-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-08-18</a></li>
 <li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-08-19-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-08-19</a></li>
+<li><a href="https://github.com/woowacourse-teams/2022-momo/wiki/2022-08-30-%ED%9A%8C%EC%9D%98%EB%A1%9D">2022-08-30</a></li>
 </ul>
 </details>
 
