@@ -1,1 +1,2 @@
-![176805369-5154b062-15ec-4b37-a19a-eb95606c1092](https://user-images.githubusercontent.com/92148749/178634913-073d8f7f-ad83-4b4a-99a5-5a77c0e6f47a.png)
+
+<img width="1001" alt="스크린샷 2022-10-07 오후 12 14 49" src="https://user-images.githubusercontent.com/22176552/194460430-b5bfe005-c75b-44f3-84e8-ac4c6de3ea06.png">
